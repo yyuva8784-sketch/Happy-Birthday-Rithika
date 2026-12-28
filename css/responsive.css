@@ -1,0 +1,92 @@
+/* ==========================================================================
+   Rithika's Birthday Surprise — Responsive Breakpoints
+   Desktop, Tablet & Mobile Support
+   ========================================================================== */
+
+@media (max-width: 920px) {
+  .topbar {
+    position: relative;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 900;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+    border-radius: 20px;
+    background: rgba(27, 16, 45, 0.96);
+    box-shadow: 0 22px 55px rgba(8, 3, 18, 0.78);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    text-align: center;
+    padding: 11px 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    padding: 14px 0 8px;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .music-label {
+    display: none;
+  }
+
+  .glass-card {
+    padding: 24px 18px;
+    border-radius: 22px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .actions .btn {
+    width: 100%;
+  }
+
+  .lightbox-dialog {
+    padding: 14px;
+  }
+
+  .lightbox-nav {
+    width: 38px;
+    height: 38px;
+  }
+
+  .music-fallback-banner {
+    left: 16px;
+    right: 16px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

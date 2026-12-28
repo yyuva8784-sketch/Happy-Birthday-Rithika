@@ -1,0 +1,18 @@
+# Note: config.js is committed here only with non-secret demo/public config for GitHub Pages.
+# Never commit passwords or service_role keys.
+
+# Old starter prototype folder
+Rithika_Birthday_Surprise/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & logs
+node_modules/
+*.log
+.env
+.env.*

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24143D">
+  <title>Happy Birthday Rithika! 🎂 | For Rithika</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/heart-favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="birthday" data-protected="true" class="auth-pending">
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <div class="stars-layer" id="starsLayer" aria-hidden="true"></div>
+  <div class="particle-layer" id="particleLayer" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="welcome.html" data-nav>
+        <span class="brand-heart" aria-hidden="true">💜</span>
+        <span>For Rithika</span>
+      </a>
+
+      <div class="topbar-controls">
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Birthday journey">
+          <a class="nav-link" href="welcome.html" data-nav>Welcome</a>
+          <a class="nav-link" href="memories.html" data-nav>Memories</a>
+          <a class="nav-link" href="letter.html" data-nav>Love Letter</a>
+          <a class="nav-link active" href="birthday.html" data-nav>Celebration</a>
+          <a class="nav-link" href="final-surprise.html" data-nav>Final</a>
+        </nav>
+
+        <div class="music-widget" role="region" aria-label="Background music controls">
+          <span class="music-disc" id="musicDisc" aria-hidden="true">♫</span>
+          <span class="music-label" id="musicLabel">Our Song</span>
+          <button class="icon-btn" id="musicPlayBtn" type="button" aria-label="Play background music" aria-pressed="false">▶</button>
+          <button class="icon-btn" id="musicMuteBtn" type="button" aria-label="Mute background music" aria-pressed="false">🔊</button>
+        </div>
+
+        <button class="logout-btn" id="logoutBtn" type="button" aria-label="Lock surprise and log out">
+          Lock
+        </button>
+      </div>
+    </header>
+
+    <main class="page-main" id="mainContent">
+      <canvas class="celebration-canvas" id="celebrationCanvas" aria-hidden="true"></canvas>
+
+      <section class="glass-card page-transition-in" aria-labelledby="birthdayTitle">
+        <span class="eyebrow">Chapter 04 · Celebration</span>
+        <h1 id="birthdayTitle">Happy Birthday Rithika! 🎂</h1>
+        <p class="lead">
+          Today is your special day. Keep smiling, keep shining and keep being the wonderful person you are.
+        </p>
+
+        <div class="cake-stage">
+          <div
+            class="cake-wrapper float-gentle"
+            id="birthdayCake"
+            role="button"
+            tabindex="0"
+            aria-label="Interactive birthday cake. Click or press Enter to blow out or relight the candles."
+          >
+            <div class="candles-row" aria-hidden="true">
+              <div class="candle">
+                <span class="candle-wick"></span>
+                <span class="flame"></span>
+                <span class="smoke-puff"></span>
+              </div>
+              <div class="candle">
+                <span class="candle-wick"></span>
+                <span class="flame"></span>
+                <span class="smoke-puff"></span>
+              </div>
+              <div class="candle">
+                <span class="candle-wick"></span>
+                <span class="flame"></span>
+                <span class="smoke-puff"></span>
+              </div>
+            </div>
+            <div class="cake-top-tier"></div>
+            <div class="cake-bottom-tier"></div>
+            <div class="cake-plate"></div>
+          </div>
+
+          <p class="cake-status" id="cakeStatus" aria-live="polite">
+            Tap the cake or click below to blow out the candles!
+          </p>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-secondary" id="blowCandlesBtn" type="button">
+            Blow Out Candles 🌬️
+          </button>
+          <button class="btn btn-primary" id="makeWishBtn" type="button">
+            Make a Birthday Wish ✨
+          </button>
+        </div>
+
+        <div class="wish-reveal" id="wishReveal" role="status" aria-live="polite">
+          <p class="tanglish-line">
+            May every star in this lavender sky grant your sweetest dreams, Rithika! 🌟
+          </p>
+          <p class="lead">
+            Wishing you endless joy, peace, laughter, and a lifetime of beautiful moments ahead. Happy Birthday, my love! 💜
+          </p>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-secondary" href="letter.html" data-nav>← Back</a>
+          <a class="btn btn-primary" href="final-surprise.html" data-nav>One Last Surprise 💜</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Created with Love by Yuva ❤️
+    </footer>
+  </div>
+
+  <button class="music-fallback-banner" id="musicFallbackBanner" type="button" aria-label="Tap to play romantic background music">
+    <span>♫ Tap here to play our song 💜</span>
+  </button>
+
+  <audio id="bg-music" loop preload="auto"></audio>
+
+  <script src="config.example.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/birthday.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+</body>
+</html>

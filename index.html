@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24143D">
+  <title>Hey Beautiful! 💜 | For Rithika</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/heart-favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login" data-protected="false" class="auth-ready">
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <div class="stars-layer" id="starsLayer" aria-hidden="true"></div>
+  <div class="particle-layer" id="particleLayer" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-heart" aria-hidden="true">💜</span>
+        <span>Rithu's Little World</span>
+      </a>
+    </header>
+
+    <main class="page-main" id="mainContent">
+      <section class="glass-card login-card page-transition-in" aria-labelledby="loginTitle">
+        <div class="login-heart pulse-heart" aria-hidden="true">💜</div>
+        <span class="eyebrow">A Private Surprise</span>
+        <h1 id="loginTitle">Hey Beautiful! 💜</h1>
+        <p class="lead">I was created a little world just for you.</p>
+        <p class="tanglish-line">Are you ready to unlock your birthday surprise?</p>
+
+        <form class="login-form" id="loginForm" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="username">Username</label>
+            <div class="input-wrap">
+              <input
+                class="text-input"
+                id="username"
+                name="username"
+                type="text"
+                autocomplete="username"
+                placeholder="Enter your username"
+                required
+              >
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="password">Password</label>
+            <div class="input-wrap">
+              <input
+                class="text-input has-toggle"
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Enter your secret password"
+                required
+              >
+              <button
+                class="toggle-password"
+                id="togglePassword"
+                type="button"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="form-error" id="loginError" role="alert" aria-live="polite"></div>
+
+          <button class="btn btn-primary" id="loginSubmit" type="submit">
+            <span class="btn-loader" aria-hidden="true"></span>
+            <span>Unlock My Surprise ✨</span>
+          </button>
+        </form>
+
+        <!-- <div class="auth-mode-notice" id="authModeNotice" aria-live="polite"></div> -->
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Created with Love by Yuva❤️
+    </footer>
+  </div>
+
+  <audio id="bg-music" loop preload="auto"></audio>
+
+  <script src="config.example.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/birthday.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+</body>
+</html>
